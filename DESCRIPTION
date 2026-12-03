@@ -1,8 +1,9 @@
 Package: autoRasch
-Version: 0.2.2
+Version: 0.2.2.9001
 Date: 2022-10-19
 Title: Semi-Automated Rasch Analysis
 Description: Performs Rasch analysis (semi-)automatically, which has been shown to be comparable with the standard Rasch analysis (Feri Wijayanto et al. (2021) <doi:10.1111/bmsp.12218>, Feri Wijayanto et al. (2022) <doi:10.3758/s13428-022-01947-9>, Feri Wijayanto et al. (2022) <doi:10.1177/01466216221125178>).
+    Compatibility updates by Renova.
 Authors@R: 
   c(person(given = "Feri",
            family = "Wijayanto",

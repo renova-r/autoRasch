@@ -1,12 +1,26 @@
 # autoRasch
-R package for semi-automated Rasch analysis
+
+Semi-Automated Rasch Analysis.
+
+Compatibility updates by Renova.
+
+## Changes in 0.2.2.9001
+
+- Updates R help formatting and links in `man/autoRaschOptions.Rd`, `man/fit.Rd`, `man/pcm.Rd`, `man/pcm_dif.Rd`, `man/reliability.Rd`.
 
 ## Installation
-```{}
-# install.packages("remotes")
-remotes::install_github("fwijayanto/autoRasch", build_manual = TRUE, build_vignettes = TRUE)
+
+```r
+install.packages("autoRasch", repos = c(
+  Renova = "https://renova-r.r-universe.dev",
+  CRAN = "https://cloud.r-project.org"
+))
 ```
 
-## Usage
+Version `0.2.2.9001` is based on [CRAN 0.2.2](https://cran.r-project.org/package=autoRasch).
 
-Please refers to the vignettes and function manual documentations which have been provided along within the package.
+## Credit
+
+Feri Wijayanto [aut, cre], Ioan Gabriel Bucur [aut], Perry Groot [aut], Tom Heskes [aut], Karlien Mul [ctb], Baziel G.M. van Engelen [ctb]
+
+Original license `GPL-2`. The source DESCRIPTION retains the author's metadata.
